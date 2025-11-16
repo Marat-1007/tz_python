@@ -1,0 +1,2 @@
+JWT_TOKEN_PERIOD = 12  # hours
+EMAIL_TOKEN_PERIOD = 3600  # seconds
